@@ -19,7 +19,7 @@ A Telegram bot built with `python-telegram-bot` (v20+) that automates channel jo
 1. **Clone the repository**
 ```bash
 git clone https://github.com/jerseydrush/Telegram-Channel-Join-Request-Bot/
-cd telegram-channel-join-bot
+cd Telegram-Channel-Join-Request-Bot
 
 ```
 
@@ -95,7 +95,7 @@ Telegram-бот на базе `python-telegram-bot` (v20+) для автомат
 
 ```bash
 git clone https://github.com/jerseydrush/Telegram-Channel-Join-Request-Bot/
-cd telegram-channel-join-bot
+cd Telegram-Channel-Join-Request-Bot
 
 ```
 
